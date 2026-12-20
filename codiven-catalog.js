@@ -161,7 +161,7 @@
       name: 'Cafeteras con Cápsulas Lavazza',
       badge: 'Cápsulas Lavazza · Despachos y Pymes',
       tagline: 'El auténtico espresso italiano en cápsulas monodosis Lavazza con cero limpieza y máxima comodidad.',
-      image: './img/capsulas_lavazza.jpg',
+      image: './img/capsulas_lavazza.png',
       idealFor: 'Despachos profesionales, salas de juntas, clínicas, peluquerías y oficinas de 3 a 20 personas.',
       highlights: [
         'Cápsulas selladas Lavazza que conservan todo el aroma hasta el momento de servir',
