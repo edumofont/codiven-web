@@ -113,7 +113,7 @@
           </h1>
 
           <p class="text-base sm:text-lg text-slate-300 leading-relaxed">
-            Más de <strong class="text-white">50 años</strong> instalando, reponiendo y manteniendo máquinas de café, snacks, bebidas frías y fuentes de agua con marcas líderes como <strong class="text-amber-300">Necta, Saeco, Azkoyen y Lavazza</strong>. Ahora con tecnología <strong class="text-emerald-300">Contactless Telmarkt NT</strong> y asistencia técnica directa en Lleida.
+            Más de <strong class="text-white">50 años</strong> instalando, reponiendo y manteniendo máquinas de café en grano, <strong class="text-amber-300">cápsulas Lavazza</strong>, máquinas mixtas, snacks y <strong class="text-amber-300">fuentes de agua con garrafones de 20L</strong> de marcas líderes como <strong class="text-amber-300">Necta y Saeco</strong>. Con tecnología <strong class="text-emerald-300">Contactless Telmarkt NT</strong> y asistencia técnica directa en Lleida.
           </p>
 
           <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
@@ -177,7 +177,7 @@
             <div class="absolute inset-0 bg-gradient-to-t from-[#090b10] via-transparent to-transparent"></div>
             <div class="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 bg-[#0c0f16]/90 backdrop-blur-md border border-white/10 rounded-2xl p-4">
               <div>
-                <div class="text-xs font-mono text-amber-400 font-bold uppercase">INSTALACIÓN LLAVE EN MANO</div>
+                <div class="text-xs font-mono text-amber-400 font-bold uppercase">SERVICIO INTEGRAL EN LLEIDA</div>
                 <div class="text-sm sm:text-base font-bold text-white">Sin preocupaciones de reposición ni averías</div>
               </div>
               <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-xs font-mono font-bold">
@@ -255,21 +255,30 @@
     </section>
 
     <!-- ========================================================= -->
-    <!-- CATÁLOGO VISUAL DE MÁQUINAS NECTA (CLICABLES)             -->
+    <!-- CATÁLOGO VISUAL DE MÁQUINAS Y SOLUCIONES (9 CLICABLES)    -->
     <!-- ========================================================= -->
     <section id="maquinas" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
-      <div class="text-center max-w-3xl mx-auto mb-12">
+      <div class="text-center max-w-3xl mx-auto mb-8">
         <span class="text-xs font-mono font-bold uppercase tracking-widest text-amber-400 bg-amber-500/10 px-3.5 py-1.5 rounded-full border border-amber-500/30">
-          GAMA NECTA OFICIAL &bull; HAZ CLIC PARA VER FICHA
+          CATÁLOGO COMPLETO &bull; HAZ CLIC EN CADA EQUIPO
         </span>
         <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black text-white mt-4">
-          Nuestras 3 máquinas estrella para tu empresa.
+          Variedad real de máquinas para cada empresa.
         </h2>
-        <p class="text-slate-400 text-sm sm:text-base mt-3">Todas equipadas con pago Contactless Telmarkt NT y asistencia técnica directa en Lleida.</p>
+        <p class="text-slate-400 text-sm sm:text-base mt-3">Desde cafeteras con cápsulas Lavazza o fuentes de agua 20L hasta equipos Necta Touch, mixtas y conjuntos combinados.</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div onclick="openMachineModal('barista-1000')" class="luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-amber-400/60 transition">
+      <!-- Pestañas de filtro -->
+      <div class="flex flex-wrap items-center justify-center gap-2 mb-10">
+        <button onclick="filterCatalog('all', this)" class="cat-tab px-4 py-2 rounded-full bg-amber-400 text-slate-950 font-black text-xs sm:text-sm cursor-pointer transition">Todas (9)</button>
+        <button onclick="filterCatalog('cafe', this)" class="cat-tab px-4 py-2 rounded-full bg-slate-900 border border-slate-700 text-slate-300 hover:border-amber-400/50 font-bold text-xs sm:text-sm cursor-pointer transition">☕ Café y Cápsulas (5)</button>
+        <button onclick="filterCatalog('mixtas', this)" class="cat-tab px-4 py-2 rounded-full bg-slate-900 border border-slate-700 text-slate-300 hover:border-amber-400/50 font-bold text-xs sm:text-sm cursor-pointer transition">🥨 Mixtas y Snacks (3)</button>
+        <button onclick="filterCatalog('agua', this)" class="cat-tab px-4 py-2 rounded-full bg-slate-900 border border-slate-700 text-slate-300 hover:border-amber-400/50 font-bold text-xs sm:text-sm cursor-pointer transition">💧 Fuentes de Agua 20L (1)</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- 1. Barista 1000 Touch -->
+        <div data-cat="cafe" onclick="openMachineModal('barista-1000')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-amber-400/60 transition">
           <div>
             <div class="relative overflow-hidden bg-[#f4f5f7] h-72 p-4 flex items-center justify-center">
               <img src="./img/barista_1000_touch.jpg" alt="Necta Barista 1000 Touch" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
@@ -278,9 +287,7 @@
             <div class="p-6">
               <span class="text-xs font-mono font-bold text-amber-400 uppercase">01 &bull; Café de Pie · Alta Capacidad</span>
               <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Necta Barista 1000 Touch</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Pantalla táctil Full HD 24" frameless, 650–1.000 vasos Dual Cup, hasta 5 kg de grano y grupo Z4000. Ideal para grandes centros.
-              </p>
+              <p class="text-sm text-slate-300 leading-relaxed">Pantalla táctil 24" frameless, 650–1.000 vasos Dual Cup, hasta 5 kg de grano y grupo Z4000. Ideal para grandes centros.</p>
             </div>
           </div>
           <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
@@ -289,7 +296,8 @@
           </div>
         </div>
 
-        <div onclick="openMachineModal('barista-300')" class="luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-emerald-400/60 transition">
+        <!-- 2. Barista 300 Touch -->
+        <div data-cat="cafe" onclick="openMachineModal('barista-300')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-emerald-400/60 transition">
           <div>
             <div class="relative overflow-hidden bg-[#f4f5f7] h-72 p-4 flex items-center justify-center">
               <img src="./img/barista_300_touch.jpg" alt="Necta Barista 300 Touch" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
@@ -298,9 +306,7 @@
             <div class="p-6">
               <span class="text-xs font-mono font-bold text-emerald-400 uppercase">02 &bull; Sobremesa · Oficinas</span>
               <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Necta Barista 300 Touch</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Formato compacto con pantalla Full HD 13,3", hasta 300 vasos, grupo Z4000 y eficiencia Clase A para despachos y pymes.
-              </p>
+              <p class="text-sm text-slate-300 leading-relaxed">Formato compacto con pantalla Full HD 13,3", hasta 300 vasos, grupo Z4000 y eficiencia Clase A para despachos y pymes.</p>
             </div>
           </div>
           <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
@@ -309,7 +315,8 @@
           </div>
         </div>
 
-        <div onclick="openMachineModal('gusto-8-pro')" class="luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-sky-400/60 transition">
+        <!-- 3. Gusto 8 Pro Touch -->
+        <div data-cat="mixtas" onclick="openMachineModal('gusto-8-pro')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-sky-400/60 transition">
           <div>
             <div class="relative overflow-hidden bg-[#f4f5f7] h-72 p-4 flex items-center justify-center">
               <img src="./img/gusto_8_pro_touch.jpg" alt="Necta Gusto 8 Pro Touch" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
@@ -318,14 +325,126 @@
             <div class="p-6">
               <span class="text-xs font-mono font-bold text-sky-400 uppercase">03 &bull; Snacks, Frescos &amp; Frías</span>
               <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Necta Gusto 8 Pro Touch</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Pantalla táctil 7" con cesta múltiple, alérgenos en pantalla, bandejas VisioShop y gas natural R290. Combinable con Barista.
-              </p>
+              <p class="text-sm text-slate-300 leading-relaxed">Pantalla táctil 7" con cesta múltiple, alérgenos en pantalla, bandejas VisioShop y gas natural R290. Combinable con Barista.</p>
             </div>
           </div>
           <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
             <span>✓ Alérgenos voz + NFC</span>
             <span class="text-sky-400 font-bold group-hover:translate-x-1 transition-transform">Ver ficha &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 4. Mixta Compacta (Cafetera arriba + Snack abajo) -->
+        <div data-cat="mixtas" onclick="openMachineModal('mixta-compacta')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-amber-400/60 transition">
+          <div>
+            <div class="relative overflow-hidden bg-white h-72 p-4 flex items-center justify-center">
+              <img src="./img/mixta_compacta.png" alt="Máquina Mixta Cafetera arriba y Snack abajo" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/85 text-amber-300 font-mono text-[11px] font-bold">2 en 1 · Mixta</span>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-mono font-bold text-amber-400 uppercase">04 &bull; Cafetera arriba + Snack abajo</span>
+              <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Máquina Mixta Compacta</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Solución completa en un solo espacio: módulo superior de café caliente y módulo inferior refrigerado para snacks y bebidas.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
+            <span>✓ Telmarkt NT Contactless</span>
+            <span class="text-amber-400 font-bold group-hover:translate-x-1 transition-transform">Ver ficha &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 5. Conjunto Combinado Grande (Cafetera + Snack juntas) -->
+        <div data-cat="mixtas" onclick="openMachineModal('conjunto-combinado')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-emerald-400/60 transition">
+          <div>
+            <div class="relative overflow-hidden bg-white h-72 p-4 flex items-center justify-center">
+              <img src="./img/conjunto_combinado.png" alt="Conjunto Combinado Cafetera grande y Snack juntas" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/85 text-emerald-300 font-mono text-[11px] font-bold">Batería Doble</span>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-mono font-bold text-emerald-400 uppercase">05 &bull; Cafetera grande + Snack juntas</span>
+              <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Conjunto Combinado Grande</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Cafetera de pie gran formato acoplada junto a expendedora de snacks y bebidas frías para empresas de alta demanda.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
+            <span>✓ Telmarkt NT Contactless</span>
+            <span class="text-emerald-400 font-bold group-hover:translate-x-1 transition-transform">Ver ficha &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 6. Necta Barista 200 -->
+        <div data-cat="cafe" onclick="openMachineModal('barista-200')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-amber-400/60 transition">
+          <div>
+            <div class="relative overflow-hidden bg-[#f4f5f7] h-72 p-4 flex items-center justify-center">
+              <img src="./img/barista_200.png" alt="Necta Barista 200" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/85 text-amber-300 font-mono text-[11px] font-bold">Grano Compacta</span>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-mono font-bold text-amber-400 uppercase">06 &bull; Sobremesa · Café en Grano</span>
+              <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Necta Barista 200</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Cafetera compacta con tolva visible de grano y selección directa, perfecta para oficinas medianas y salas de descanso.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
+            <span>✓ Telmarkt NT Contactless</span>
+            <span class="text-amber-400 font-bold group-hover:translate-x-1 transition-transform">Ver ficha &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 7. Necta Concerto -->
+        <div data-cat="cafe" onclick="openMachineModal('concerto')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-amber-400/60 transition">
+          <div>
+            <div class="relative overflow-hidden bg-[#f4f5f7] h-72 p-4 flex items-center justify-center">
+              <img src="./img/necta_concerto.png" alt="Necta Concerto" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/85 text-amber-300 font-mono text-[11px] font-bold">Hasta 500 vasos</span>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-mono font-bold text-amber-400 uppercase">07 &bull; Café de Pie · Versátil</span>
+              <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Necta Concerto</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Equipo de pie fiable con amplia carta de cafés, tés y chocolate, combinable en batería junto a máquinas de snacks.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
+            <span>✓ Telmarkt NT Contactless</span>
+            <span class="text-amber-400 font-bold group-hover:translate-x-1 transition-transform">Ver ficha &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 8. Cafeteras con Cápsulas Lavazza -->
+        <div data-cat="cafe" onclick="openMachineModal('capsulas-lavazza')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-sky-400/60 transition">
+          <div>
+            <div class="relative overflow-hidden bg-[#f4f5f7] h-72 p-4 flex items-center justify-center">
+              <img src="./img/capsulas_lavazza.jpg" alt="Cafeteras con Cápsulas Lavazza" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/85 text-sky-300 font-mono text-[11px] font-bold">Cápsulas Lavazza</span>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-mono font-bold text-sky-400 uppercase">08 &bull; Despachos y Pymes</span>
+              <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Cafeteras con Cápsulas Lavazza</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Espresso italiano en cápsulas monodosis con cero limpieza y reposición periódica de cajas y complementos.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
+            <span>✓ Sin obras ni tomas</span>
+            <span class="text-sky-400 font-bold group-hover:translate-x-1 transition-transform">Ver ficha &rarr;</span>
+          </div>
+        </div>
+
+        <!-- 9. Fuentes de Agua con Garrafones de 20L -->
+        <div data-cat="agua" onclick="openMachineModal('fuente-agua-20l')" class="catalog-item luxury-card rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer group hover:border-cyan-400/60 transition">
+          <div>
+            <div class="relative overflow-hidden bg-[#f4f5f7] h-72 p-4 flex items-center justify-center">
+              <img src="./img/fuente_agua_20l.jpg" alt="Fuentes de Agua con Garrafones de 20L" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-slate-950/85 text-cyan-300 font-mono text-[11px] font-bold">Garrafones 20L</span>
+            </div>
+            <div class="p-6">
+              <span class="text-xs font-mono font-bold text-cyan-400 uppercase">09 &bull; Servicio de Agua</span>
+              <h3 class="text-xl font-bold text-white mt-1.5 mb-2">Fuentes de Agua (Garrafones 20L)</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">Dispensadores de agua fría y natural/caliente con entrega periódica de garrafones de 20L sin necesidad de fontanería.</p>
+            </div>
+          </div>
+          <div class="px-6 pb-6 pt-3 border-t border-slate-800/80 text-xs text-slate-300 flex justify-between items-center">
+            <span>✓ Entrega periódica Lleida</span>
+            <span class="text-cyan-400 font-bold group-hover:translate-x-1 transition-transform">Ver ficha &rarr;</span>
           </div>
         </div>
       </div>
@@ -426,10 +545,13 @@
 
             <div>
               <label class="block text-xs font-mono font-bold uppercase text-amber-400 mb-2.5">3. Qué queréis ofrecer</label>
-              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="cfg-need">
-                <button onclick="setConfig('need', 'Café + Agua', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-sm font-semibold border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-amber-400/50 transition">☕ Café + Agua</button>
-                <button onclick="setConfig('need', 'Café + Snacks + Frías', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-sm font-semibold border border-amber-400 bg-amber-500/20 text-white transition">🥪 Café + Snacks</button>
-                <button onclick="setConfig('need', 'Todo Completo 360°', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-sm font-semibold border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-amber-400/50 transition">🚀 Pack 360°</button>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5" id="cfg-need">
+                <button onclick="setConfig('need', 'Café + Agua', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-amber-400/50 transition">☕ Café + Agua 20L</button>
+                <button onclick="setConfig('need', 'Cápsulas Lavazza', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-amber-400/50 transition">🫧 Cápsulas Lavazza</button>
+                <button onclick="setConfig('need', 'Mixta (Café + Snack)', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-amber-400/50 transition">🥨 Mixta (Café+Snack)</button>
+                <button onclick="setConfig('need', 'Café + Snacks', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-amber-400 bg-amber-500/20 text-white transition">🥪 Café + Snacks</button>
+                <button onclick="setConfig('need', 'Fuentes de Agua 20L', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-amber-400/50 transition">💧 Fuentes Agua 20L</button>
+                <button onclick="setConfig('need', 'Pack 360°', this)" class="cfg-btn-need px-3 py-3 rounded-xl text-xs sm:text-sm font-semibold border border-slate-700 bg-slate-900/80 text-slate-300 hover:border-amber-400/50 transition">🚀 Pack 360°</button>
               </div>
             </div>
           </div>
@@ -548,6 +670,20 @@
   </footer>
 
   <script>
+    function filterCatalog(cat, btn) {
+      document.querySelectorAll('.cat-tab').forEach(b => {
+        b.className = 'cat-tab px-4 py-2 rounded-full bg-slate-900 border border-slate-700 text-slate-300 hover:border-amber-400/50 font-bold text-xs sm:text-sm cursor-pointer transition';
+      });
+      btn.className = 'cat-tab px-4 py-2 rounded-full bg-amber-400 text-slate-950 font-black text-xs sm:text-sm cursor-pointer transition';
+      document.querySelectorAll('.catalog-item').forEach(card => {
+        if (cat === 'all' || card.dataset.cat === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
     function toggleMobileMenu() {
       document.getElementById('mobile-menu').classList.toggle('hidden');
     }
@@ -559,7 +695,7 @@
     const cfg = {
       space: 'Oficina / Despacho',
       size: '20 a 60',
-      need: 'Café + Snacks + Frías'
+      need: 'Café + Snacks'
     };
 
     function setConfig(key, value, btn) {
