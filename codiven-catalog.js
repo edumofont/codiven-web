@@ -321,7 +321,7 @@
 
     const msg = encodeURIComponent(`Hola Codiven, me interesa recibir información sobre: ${m.name}.`);
     document.getElementById('cm-wa').href = `https://wa.me/34608738961?text=${msg}`;
-    document.getElementById('cm-mail').href = `mailto:info@codiven.net?subject=${encodeURIComponent('Información ' + m.name)}&body=${msg}`;
+    document.getElementById('cm-mail').href = `mailto:codiven@codiven.net?subject=${encodeURIComponent('Información ' + m.name)}&body=${msg}`;
 
     document.getElementById('codiven-machine-modal').classList.remove('hidden');
   };

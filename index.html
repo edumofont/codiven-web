@@ -617,7 +617,7 @@
               <a id="cfg-whatsapp-btn" href="https://wa.me/34608738961" target="_blank" class="block w-full py-3.5 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-400 hover:from-emerald-400 hover:to-emerald-300 text-slate-950 font-black text-sm text-center uppercase tracking-wider transition">
                 💬 Pedir este Pack por WhatsApp
               </a>
-              <a id="cfg-email-btn" href="mailto:info@codiven.net" class="block w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-amber-400/50 hover:border-amber-300 text-amber-300 font-bold text-xs sm:text-sm text-center uppercase tracking-wider transition">
+              <a id="cfg-email-btn" href="mailto:codiven@codiven.net" class="block w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-amber-400/50 hover:border-amber-300 text-amber-300 font-bold text-xs sm:text-sm text-center uppercase tracking-wider transition">
                 📧 Enviar Configuración por Email
               </a>
             </div>
@@ -693,7 +693,7 @@
           <a href="https://wa.me/34608738961?text=Hola%20CODIVEN%2C%20me%20interesa%20instalar%20m%C3%A1quinas%20de%20vending%20en%20mi%20empresa" target="_blank" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-sm uppercase tracking-wider transition">
             💬 WhatsApp Directo
           </a>
-          <a href="mailto:info@codiven.net?subject=Solicitud%20de%20informaci%C3%B3n%20Vending%20-%20CODIVEN" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-cyan-400/50 hover:border-cyan-300 text-cyan-300 font-black text-sm uppercase tracking-wider transition">
+          <a href="mailto:codiven@codiven.net?subject=Solicitud%20de%20informaci%C3%B3n%20Vending%20-%20CODIVEN" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-cyan-400/50 hover:border-cyan-300 text-cyan-300 font-black text-sm uppercase tracking-wider transition">
             📧 Enviar Email
           </a>
         </div>
@@ -764,7 +764,7 @@
 
       const emailSubject = `Solicitud Pack Vending (${cfg.space} - ${cfg.size} personas)`;
       const emailBody = `Hola equipo de CODIVEN,\n\nHe configurado mi recomendación en vuestra web:\n- Tipo de espacio: ${cfg.space}\n- Personas al día: ${cfg.size}\n- Pack recomendado: ${machine}\n- Reposición estimada: ${freq}\n\nPor favor, enviadme información para la instalación.\n\nNombre / Empresa:\nTeléfono de contacto:`;
-      document.getElementById('cfg-email-btn').href = `mailto:info@codiven.net?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+      document.getElementById('cfg-email-btn').href = `mailto:codiven@codiven.net?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
     }
 
     updateConfigOutput();
